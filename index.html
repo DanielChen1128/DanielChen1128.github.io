@@ -86,26 +86,69 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="grid-overlay"></span>
+      </div>
       <div class="hero__inner">
-        <p class="hero__eyebrow">Speech &middot; Audio &middot; Machine Learning</p>
-        <h1 class="hero__name">Kuan-Yu Chen <span class="hero__alias">(Daniel)</span></h1>
-        <p class="hero__title">Ph.D. Student &amp; AI Researcher</p>
-        <p class="hero__lede">
-          I study speech and audio intelligence at National Taiwan University and the
-          AI Research Center, Inventec Corporation &mdash; spanning zero-shot speech
-          editing, audio watermarking and backdoor security, bias in instruction TTS,
-          and diffusion-based tone morphing.
-        </p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#publications">View publications</a>
-          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        <div class="hero__text">
+          <p class="hero__eyebrow"><span class="pulse"></span>Speech &middot; Audio &middot; Machine Learning</p>
+          <h1 class="hero__name">Kuan-Yu&nbsp;Chen <span class="hero__alias">(Daniel)</span></h1>
+          <p class="hero__title">Ph.D. Student &amp; AI Researcher</p>
+          <p class="hero__lede">
+            I build speech and audio intelligence at National Taiwan University and the
+            AI Research Center, Inventec &mdash; from zero-shot speech editing and
+            audio-watermark security to bias in instruction TTS and diffusion-based
+            tone morphing.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#publications">
+              View publications
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero__meta">
+            <li><a href="https://github.com/DanielChen1128" rel="me noopener" target="_blank">GitHub</a></li>
+            <li><a href="https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&amp;hl=en" rel="me noopener" target="_blank">Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/kuan-yu-chen-356833244/" rel="me noopener" target="_blank">LinkedIn</a></li>
+            <li><a href="mailto:de666vv@gmail.com">Email</a></li>
+          </ul>
         </div>
-        <ul class="hero__meta">
-          <li><a href="https://github.com/DanielChen1128" rel="me noopener" target="_blank">GitHub</a></li>
-          <li><a href="https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&amp;hl=en" rel="me noopener" target="_blank">Google Scholar</a></li>
-          <li><a href="https://www.linkedin.com/in/kuan-yu-chen-356833244/" rel="me noopener" target="_blank">LinkedIn</a></li>
-          <li><a href="mailto:de666vv@gmail.com">Email</a></li>
-        </ul>
+
+        <div class="hero__portrait">
+          <div class="portrait">
+            <div class="portrait__glow" aria-hidden="true"></div>
+            <img
+              src="assets/portrait.jpg"
+              srcset="assets/portrait-sm.jpg 480w, assets/portrait.jpg 900w"
+              sizes="(max-width: 640px) 60vw, 340px"
+              width="900" height="1200"
+              alt="Portrait of Kuan-Yu Chen (Daniel)"
+              loading="eager" decoding="async" />
+            <span class="portrait__badge portrait__badge--top">PhD @ NTU</span>
+            <span class="portrait__badge portrait__badge--bottom">AI Research · Inventec</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>Speech Editing</span><span>&bull;</span>
+          <span>Audio Watermarking</span><span>&bull;</span>
+          <span>Instruction TTS Bias</span><span>&bull;</span>
+          <span>Diffusion Models</span><span>&bull;</span>
+          <span>Music Information Retrieval</span><span>&bull;</span>
+          <span>PyTorch</span><span>&bull;</span>
+          <span>Speech Editing</span><span>&bull;</span>
+          <span>Audio Watermarking</span><span>&bull;</span>
+          <span>Instruction TTS Bias</span><span>&bull;</span>
+          <span>Diffusion Models</span><span>&bull;</span>
+          <span>Music Information Retrieval</span><span>&bull;</span>
+          <span>PyTorch</span><span>&bull;</span>
+        </div>
       </div>
     </section>
 
@@ -117,12 +160,11 @@
       </div>
       <div class="about">
         <div class="about__body">
-          <p>
-            I am a Ph.D. student and AI researcher specializing in speech, audio, and
-            machine learning. My work sits at the intersection of generative audio and
-            trustworthy AI &mdash; building systems that edit and synthesize speech under
-            real-world noise, and probing how such systems can be protected, attacked,
-            or biased.
+          <p class="lead">
+            I am a Ph.D. student and AI researcher working at the intersection of
+            generative audio and trustworthy AI &mdash; building systems that edit and
+            synthesize speech under real-world noise, and probing how such systems can
+            be protected, attacked, or biased.
           </p>
           <p>
             My greatest trait is a passion for learning. I approach every opportunity
@@ -163,18 +205,22 @@
       </div>
       <div class="cards">
         <article class="card">
+          <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M8 7v10M4 10v4M16 6v12M20 9v6"/></svg></span>
           <h3 class="card__title">Speech Editing &amp; Synthesis</h3>
           <p>Noise-resilient, zero-shot speech editing with in-context enhancement for insertion and replacement in real-world acoustic conditions.</p>
         </article>
         <article class="card">
+          <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z"/><path d="M9 12l2 2 4-4"/></svg></span>
           <h3 class="card__title">Audio Security &amp; Watermarking</h3>
           <p>Watermark-as-trigger backdoors, data-to-model ownership protection, and robustness against acoustic filtering and model pruning.</p>
         </article>
         <article class="card">
+          <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span>
           <h3 class="card__title">Fairness in Instruction TTS</h3>
           <p>Compositional analysis of gender bias across social status, career, and persona cues, uncovering multi-dimensional interaction effects.</p>
         </article>
         <article class="card">
+          <span class="card__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
           <h3 class="card__title">Music Information Retrieval</h3>
           <p>Diffusion-based guitar tone morphing with LoRA fine-tuning and spherical interpolation in latent audio spaces.</p>
         </article>
@@ -342,10 +388,10 @@
         <span class="section__index">05</span>
         <h2 class="section__title">Contact</h2>
       </div>
-      <div class="contact">
+      <div class="contact-card">
         <p class="contact__lede">
           I&rsquo;m always glad to discuss speech and audio research, collaborations, or
-          new ideas. Reach out through any of the channels below.
+          new ideas &mdash; reach out through any channel below.
         </p>
         <ul class="contact__links">
           <li>
