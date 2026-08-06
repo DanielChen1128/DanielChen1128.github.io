@@ -80,7 +80,7 @@ img { max-width: 100%; display: block; }
 .nav { max-width: var(--maxw); margin: 0 auto; padding: .8rem var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .nav__brand { display: inline-flex; align-items: center; gap: .6rem; color: var(--text); font-family: var(--font-serif); font-weight: 600; }
 .nav__brand:hover { color: var(--text); }
-.nav__brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--accent); color: #fff; font-family: var(--font-sans); font-weight: 700; font-size: .82rem; }
+.nav__brand-mark { display: grid; place-items: center; width: 34px; height: 34px; font-size: 1.25rem; line-height: 1; }
 .nav__brand-name { font-size: 1.05rem; }
 .nav__menu { list-style: none; display: flex; align-items: center; gap: 1.4rem; margin: 0; padding: 0; }
 .nav__menu > li > a { color: var(--text-soft); font-size: .94rem; font-weight: 500; padding: .25rem 0; position: relative; }
@@ -131,13 +131,13 @@ img { max-width: 100%; display: block; }
 .social a:hover { color: var(--accent); }
 .social a:hover .ic { color: var(--accent); }
 
-/* Portrait — circular, clean */
+/* Portrait — original proportions, softly rounded corners (no ellipse) */
 .hero__portrait { display: flex; justify-content: center; }
 .portrait { margin: 0; width: min(300px, 70vw); }
 .portrait img {
-  width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 20%;
-  border-radius: 50%; border: 3px solid var(--bg-elev);
-  box-shadow: 0 0 0 1px var(--border-strong), var(--shadow);
+  width: 100%; height: auto; display: block;
+  border-radius: var(--radius); border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow);
 }
 
 /* ---- About ---- */
