@@ -21,11 +21,15 @@ assets/         Static assets (icons, media)
 
 ## Features
 
+- Clean, restrained academic layout with light/dark theme toggle.
 - Responsive navigation with a mobile menu.
-- Light/dark theme toggle that respects the OS preference and persists choice.
-- Publication filtering by topic (Speech, Security, Bias, Music).
+- Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by topic (Speech, Security, Fairness, Music, LLM). Citation counts are intentionally omitted since a static page cannot keep them current.
+- Inline SVG icons on every link (GitHub, Scholar, LinkedIn, Email, arXiv, Code).
 - Reduced-motion friendly and keyboard accessible.
 - SEO metadata, Open Graph tags, and `Person` structured data.
+
+> Publications are a manually maintained snapshot. When new papers appear on
+> Google Scholar, update the list in `index.html`.
 
 ## Local preview
 
