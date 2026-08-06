@@ -14,10 +14,18 @@
   <meta property="og:description"
     content="Ph.D. student and AI researcher in speech, audio, and machine learning at National Taiwan University." />
   <meta property="og:url" content="https://danielchen1128.github.io/" />
+  <meta property="og:image" content="https://danielchen1128.github.io/assets/portrait.jpg" />
+  <meta property="og:image:alt" content="Portrait of Kuan-Yu Chen (Daniel)" />
   <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Kuan-Yu Chen (Daniel) — Speech &amp; Audio AI Researcher" />
+  <meta name="twitter:description"
+    content="Ph.D. student and AI researcher in speech, audio, and machine learning at National Taiwan University." />
+  <meta name="twitter:image" content="https://danielchen1128.github.io/assets/portrait.jpg" />
 
   <link rel="canonical" href="https://danielchen1128.github.io/" />
   <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%BD%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%BD%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,6 +36,7 @@
 
   <script>
     (function () {
+      document.documentElement.classList.add('js');
       try {
         var stored = localStorage.getItem('theme');
         var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -52,6 +61,10 @@
     ]
   }
   </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Reusable SVG icon symbols -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -112,15 +125,11 @@
         d="M4 12h2l2-5 3 12 3-9 2 4 2-2h2" />
     </symbol>
   </svg>
-</head>
-
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="top">
     <nav class="nav" aria-label="Primary">
       <a class="nav__brand" href="#top">
-        <span class="nav__brand-mark">👽</span>
+        <span class="nav__brand-mark" aria-hidden="true">👽</span>
         <span class="nav__brand-name">Kuan-Yu&nbsp;Chen</span>
       </a>
 
@@ -136,7 +145,8 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
         <li>
-          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme"
+            aria-pressed="false" title="Switch color theme">
             <svg class="ic ic--sun">
               <use href="#i-sun" />
             </svg>
@@ -293,12 +303,12 @@
 
       <div class="pubs__bar">
         <div class="filters" role="group" aria-label="Filter publications by topic">
-          <button class="filter is-active" data-filter="all" type="button">All</button>
-          <button class="filter" data-filter="speech" type="button">Speech</button>
-          <button class="filter" data-filter="security" type="button">Security</button>
-          <button class="filter" data-filter="fairness" type="button">Fairness</button>
-          <button class="filter" data-filter="music" type="button">Music</button>
-          <button class="filter" data-filter="llm" type="button">LLM</button>
+          <button class="filter is-active" data-filter="all" type="button" aria-pressed="true">All</button>
+          <button class="filter" data-filter="speech" type="button" aria-pressed="false">Speech</button>
+          <button class="filter" data-filter="security" type="button" aria-pressed="false">Security</button>
+          <button class="filter" data-filter="fairness" type="button" aria-pressed="false">Fairness</button>
+          <button class="filter" data-filter="music" type="button" aria-pressed="false">Music</button>
+          <button class="filter" data-filter="llm" type="button" aria-pressed="false">LLM</button>
         </div>
         <a class="scholar-link" href="https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&amp;hl=en"
           target="_blank" rel="noopener">
@@ -535,7 +545,7 @@
           </div>
         </li>
       </ol>
-      <p class="pubs__empty" id="pubsEmpty" hidden>No publications match this filter.</p>
+      <p class="pubs__empty" id="pubsEmpty" role="status" aria-live="polite" hidden>No publications match this filter.</p>
     </section>
 
     <!-- EXPERIENCE -->
