@@ -150,6 +150,8 @@ img { max-width: 100%; display: block; }
 .fact + .fact { margin-top: 1.05rem; padding-top: 1.05rem; border-top: 1px solid var(--border); }
 .fact dt { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); margin-bottom: .3rem; }
 .fact dd { margin: 0; font-size: .94rem; color: var(--text); }
+.fact__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.fact__list li { font-size: .94rem; color: var(--text); line-height: 1.4; }
 
 /* ---- Research cards ---- */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
