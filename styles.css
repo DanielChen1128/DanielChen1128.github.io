@@ -133,9 +133,9 @@ img { max-width: 100%; display: block; }
 
 /* Portrait — clean, natural, no clamping decorations */
 .hero__portrait { display: flex; justify-content: center; }
-.portrait { margin: 0; width: min(320px, 72vw); }
+.portrait { margin: 0; width: min(340px, 78vw); }
 .portrait img {
-  width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 22%;
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 28%;
   border-radius: var(--radius); border: 1px solid var(--border-strong);
   box-shadow: var(--shadow);
 }
@@ -177,6 +177,7 @@ img { max-width: 100%; display: block; }
 .pub__title { font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.35; margin-bottom: .4rem; }
 .pub__authors { font-size: .92rem; color: var(--text-soft); }
 .pub__authors strong { color: var(--text); font-weight: 600; }
+.pub__note { margin-top: .5rem; font-size: .8rem; color: var(--text-faint); font-style: italic; }
 .pub__links { margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .5rem; }
 .pub__links a { display: inline-flex; align-items: center; gap: .35rem; font-size: .84rem; font-weight: 500; color: var(--text-soft); padding: .32rem .7rem; border: 1px solid var(--border); border-radius: 999px; background: var(--bg-elev); transition: color var(--transition), border-color var(--transition), background var(--transition); }
 .pub__links a:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-tint); }
@@ -211,7 +212,7 @@ img { max-width: 100%; display: block; }
 @media (max-width: 860px) {
   .hero__inner { grid-template-columns: 1fr; }
   .hero__portrait { order: -1; justify-content: flex-start; }
-  .portrait { width: min(220px, 50vw); }
+  .portrait { width: min(300px, 70vw); }
   .about { grid-template-columns: 1fr; }
   .contact { grid-template-columns: 1fr; }
 }
