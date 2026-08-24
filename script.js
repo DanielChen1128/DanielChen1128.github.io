@@ -104,6 +104,17 @@
     });
   }
 
+  /* ---- Return to the true document top (the header itself is sticky) ---- */
+  Array.prototype.slice.call(doc.querySelectorAll('a[href="#top"]')).forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    });
+  });
+
   /* ---- Publication filtering ---- */
   var filters = Array.prototype.slice.call(doc.querySelectorAll(".filter"));
   var pubs = Array.prototype.slice.call(doc.querySelectorAll(".pub"));
