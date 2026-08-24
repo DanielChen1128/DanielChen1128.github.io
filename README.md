@@ -23,7 +23,7 @@ assets/         Static assets (icons, media)
 
 - Clean, restrained academic layout with light/dark theme toggle.
 - Responsive navigation with a mobile menu.
-- Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by topic (Speech, Security, Fairness, Music, LLM). Citation counts are intentionally omitted since a static page cannot keep them current.
+- Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by topic (Speech, Security, Fairness, Music, LLM), plus a downloadable academic CV. Citation counts are intentionally omitted since a static page cannot keep them current.
 - Inline SVG icons on every link (GitHub, Scholar, LinkedIn, Email, arXiv, Code).
 - Reduced-motion friendly and keyboard accessible.
 - SEO metadata, Open Graph tags, and `Person` structured data.

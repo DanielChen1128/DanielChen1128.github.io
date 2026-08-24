@@ -1,0 +1,98 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=0.15em,topsep=0.2em}
+\titleformat{\section}{\large\bfseries\color{black}}{}{0em}{}[\vspace{-0.25em}\titlerule]
+\titlespacing*{\section}{0pt}{0.8em}{0.35em}
+\newcommand{\entry}[3]{\textbf{#1} \hfill #2\\#3\\}
+\newcommand{\paper}[4]{\textbf{#1}. #2. \emph{#3}, #4.\\}
+\begin{document}
+
+{\LARGE\textbf{Kuan-Yu Chen (Daniel)}}\\[-0.1em]
+Ph.D. Student \textbar\ Speech, Audio, and Trustworthy AI\\
+\href{mailto:de666vv@gmail.com}{de666vv@gmail.com} \textbar\
+\href{https://danielchen1128.github.io/}{danielchen1128.github.io} \textbar\
+\href{https://github.com/DanielChen1128}{GitHub} \textbar\
+\href{https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en}{Google Scholar}
+
+\section*{Profile}
+Ph.D. student and AI researcher developing generative speech and audio systems for real-world deployment. Research spans robust speech editing, instruction-guided TTS, speech fairness, audio security, and music information retrieval. Collaborates with Academia Sinica Bio-ASP Lab and Inventec AI Research Center.
+
+\section*{Technical Focus}
+\textbf{Machine learning:} deep learning for speech and audio, generative modeling, zero-shot learning, model evaluation, bias analysis.\\
+\textbf{Signal processing:} acoustic analysis, audio feature engineering, music information retrieval, vibration and sensor signals.\\
+\textbf{Programming and tools:} Python, MATLAB, Simulink, Arduino, SolidWorks.
+
+\section*{Research and Industry Experience}
+\entry{Ph.D. Student, Bio-ASP Lab, Academia Sinica}{Feb. 2026 -- Present}{
+Conduct research on ECG watermarking for biomedical signals, alongside collaborative work on trustworthy speech and audio AI, including fairness and robustness in speech technologies.}
+
+\vspace{0.3em}
+\entry{AI Researcher Intern, AI Research Center, Inventec}{Sep. 2024 -- Present}{
+Conduct research on robust speech generation, audio security, and instruction-guided text-to-speech. Develop and evaluate deep-learning methods for real-world speech and audio applications.}
+
+\vspace{0.3em}
+\entry{Audio Engineer Intern, Inventec}{Jul. 2024 -- Aug. 2024}{
+Conducted acoustic and signal analysis for industrial applications, including investigation of gear-rattling behavior and its engineering implications.}
+
+\vspace{0.3em}
+\entry{Machine Learning Engineer Intern, Leaderg}{Jan. 2024 -- Jun. 2024}{
+Supported AI model development, algorithm research, data labeling and cleaning, signal processing, and AI application software development.}
+
+\section*{Selected Research Projects}
+\textbf{Robust zero-shot speech editing} \hfill \href{https://arxiv.org/abs/2505.14066}{Paper} \textbar\ \href{https://github.com/DanielChen1128/Seamlessedit-Speech-Editing}{Code}\\
+Developed a background-noise-aware speech editing approach using in-context enhancement for insertion and replacement under real-world acoustic conditions.
+
+\vspace{0.3em}
+\textbf{Instruction TTS fairness and evaluation} \hfill \href{https://arxiv.org/abs/2603.20743}{Paper} \textbar\ \href{https://github.com/DanielChen1128/The-Binding-Effect-ITTS-bias-analysis}{Code}\\
+Analyzed how social-status, career, and persona cues combine to produce gender bias in instruction TTS; co-authored a broad survey of fairness and bias in speech AI.
+
+\vspace{0.3em}
+\textbf{Audio watermark security} \hfill \href{https://arxiv.org/abs/2510.07909}{Paper} \textbar\ \href{https://github.com/DanielChen1128/Bloodroot-Audio-Backdoor}{Code}\\
+Investigated watermarking as a mechanism for stealthy backdoors in audio models and its implications for model and data security.
+
+\vspace{0.3em}
+\textbf{Music information retrieval and generation} \hfill \href{https://arxiv.org/abs/2510.07908}{Paper}\\
+Built learning-based query-by-humming systems and developed diffusion-based guitar tone morphing methods in latent audio spaces.
+
+\newpage
+\section*{Education}
+\textbf{National Taiwan University}, Taipei, Taiwan \hfill Sep. 2024 -- Expected Jun. 2029\\
+Ph.D. in Communications Engineering, Direct Ph.D. Program\\
+Advisors: \href{https://scholar.google.com.tw/citations?hl=en&user=ZO5e5I4AAAAJ}{Yu Tsao} and \href{https://djj.ee.ntu.edu.tw/}{Jian-Jiun Ding}
+
+\vspace{0.35em}
+\textbf{National Taiwan University}, Taipei, Taiwan \hfill Sep. 2019 -- Jun. 2024\\
+B.S. in Biomechatronics Engineering
+
+\section*{Selected Publications}
+\small
+\paper{The Binding Effect: Analyzing How Multi-Dimensional Cues Form Gender Bias in Instruction TTS}{\textbf{Kuan-Yu Chen}, Yi-Cheng Lin, Po-Chung Hsieh, Huang-Cheng Chou, Chih-Fan Hsu, Jeng-Lin Li, Hung-yi Lee, Jian-Jiun Ding}{Interspeech}{2026}
+\paper{Bloodroot: When Watermarking Turns Poisonous for Stealthy Backdoor}{\textbf{Kuan-Yu Chen}, Yi-Cheng Lin, Jeng-Lin Li, Jian-Jiun Ding}{ICASSP}{2026}
+\paper{SeamlessEdit: Background Noise Aware Zero-Shot Speech Editing with in-Context Enhancement}{\textbf{Kuan-Yu Chen}, Jeng-Lin Li, De-Yan Lu, Jian-Jiun Ding}{EUSIPCO}{2026}
+\paper{Toward Fair Speech Technologies: A Comprehensive Survey of Bias and Fairness in Speech AI}{Yi-Cheng Lin, Yun-Shao Tsai*, \textbf{Kuan-Yu Chen}*, Hsiao-Ying Huang*, Huang-Cheng Chou*, Shrikanth Narayanan, Yu Tsao, Jian-Jiun Ding, Hung-yi Lee}{arXiv:2605.01597}{2026}
+\paper{Guitar Tone Morphing by Diffusion-based Model}{\textbf{Kuan-Yu Chen}, Kuan-Lin Chen, Yu-Chieh Yu, Jian-Jiun Ding}{APSIPA ASC}{2025}
+\paper{Improved Query by Humming Using Conformer-based Network with Harmonic-Aware Mechanism}{Yu-Hsuan Kung, \textbf{Kuan-Yu Chen}, Jian-Jiun Ding}{ISCAS}{2026}
+\normalsize
+
+\section*{Additional Publications}
+\small
+\paper{Findings of the First Teaching Monster Challenge: A Benchmark of Pedagogical Content Knowledge in AI Agents}{Yi-Cheng Lin, Yu-Kai Guo, Szu-Chi Chen, Bo-Han Feng, Yun-Man Hsu, Hsiang Hsieh, Yu-Jung Lin, Yue-Ling Wu, Jia-Kai Dong, An-Yu Cheng, Yu-Han Huang, Lok-Lam Ieong, \textbf{Kuan-Yu Chen}, Ming-Douo Tchouang, Shao-Hua Sun, Che Lin, Jian-Jiun Ding, Hung-yi Lee}{arXiv:2608.08852}{2026}
+\paper{Speaker Identity in Non-Verbal Vocalizations: Conditional Distillation and Mixture of Experts Approach}{Tzu-Chieh Wei, Yi-Cheng Lin, Huang-Cheng Chou, \textbf{Kuan-Yu Chen}, Hsin-Yen Sung, Shrikanth Narayanan, Hung-yi Lee}{Interspeech}{2026}
+\paper{Do You Hear What I Mean? Quantifying the Instruction-Perception Gap in Instruction-Guided Expressive Text-to-Speech Systems}{Yi-Cheng Lin, Huang-Cheng Chou, Tzu-Chieh Wei, \textbf{Kuan-Yu Chen}, Hung-yi Lee}{ICASSP}{2026}
+\paper{Creativity in LLM-based Multi-Agent Systems: A Survey}{Yi-Cheng Lin*, Kang-Chieh Chen*, Zhe-Yan Li*, Tzu-Heng Wu*, Tzu-Hsuan Wu*, \textbf{Kuan-Yu Chen}*, Hung-yi Lee, Yun-Nung Chen}{EMNLP}{2025}
+\paper{Chromagram Features Analysis for Learning-Based Query by Humming Systems}{\textbf{Kuan-Yu Chen}, Jian-Jiun Ding}{ICEIC}{2025}
+\paper{Mixed Music Instrument Classification Based on Instantaneous Frequency Analysis and Time-Variant Spectrum Information}{\textbf{Kuan-Yu Chen}, Jian-Jiun Ding, Yuan-Kai Lee}{ICGSP}{2024}
+\normalsize
+
+* Equal contribution. Full publication list: \href{https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en}{Google Scholar}.\\
+\href{https://github.com/dlion168/awesome-speech-fairness}{Awesome Speech Fairness}: curated resources accompanying the Fair Speech Technologies survey.
+
+\end{document}
