@@ -161,14 +161,14 @@ img { max-width: 100%; display: block; }
 .fact__list li { font-size: .94rem; color: var(--text); line-height: 1.4; }
 
 /* ---- Research cards ---- */
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.1rem; }
-.card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem; transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+.card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 1.8rem); transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
 .card:hover { transform: translateY(-2px); border-color: var(--border-strong); box-shadow: var(--shadow); }
-.card__title { font-family: var(--font-serif); font-size: 1.16rem; margin-bottom: .5rem; }
-.card p { color: var(--text-soft); font-size: .95rem; }
+.card__title { font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.3; margin-bottom: .75rem; text-wrap: balance; }
+.card p { max-width: 48ch; color: var(--text-soft); font-size: .95rem; line-height: 1.75; text-wrap: pretty; }
 
 /* ---- Publications ---- */
-.pubs__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
+.pubs__bar { display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; margin-bottom: 1.6rem; }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
 .filter { padding: .42rem 1rem; border-radius: 999px; border: 1px solid var(--border-strong); background: transparent; color: var(--text-soft); font-family: var(--font-sans); font-size: .86rem; font-weight: 500; cursor: pointer; transition: color var(--transition), border-color var(--transition), background var(--transition); }
 .filter:hover { border-color: var(--accent); color: var(--text); }
@@ -226,6 +226,7 @@ img { max-width: 100%; display: block; }
   .contact { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
+  .cards { grid-template-columns: 1fr; }
   .js .nav__toggle { display: flex; }
   .js .nav__menu { position: fixed; inset: var(--header-h) 0 auto 0; flex-direction: column; align-items: flex-start; gap: .3rem; background: var(--bg-elev); border-bottom: 1px solid var(--border); padding: 1rem var(--gutter) 1.5rem; transform: translateY(-120%); transition: transform 260ms ease; box-shadow: var(--shadow); }
   .js .nav__menu.is-open { transform: translateY(0); }
