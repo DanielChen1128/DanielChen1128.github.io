@@ -160,6 +160,15 @@ img { max-width: 100%; display: block; }
 .fact__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
 .fact__list li { font-size: .94rem; color: var(--text); line-height: 1.4; }
 
+/* ---- News ---- */
+.news { list-style: none; margin: 0; padding: 0; display: grid; gap: .85rem; }
+.news li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1rem; align-items: baseline; }
+.news time { font-family: var(--font-mono); font-size: .8rem; color: var(--text-faint); }
+.news span { font-size: .94rem; color: var(--text-soft); }
+@media (max-width: 480px) {
+  .news li { grid-template-columns: 1fr; gap: .2rem; }
+}
+
 /* ---- Research cards ---- */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
 .card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 1.8rem); transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition); }
