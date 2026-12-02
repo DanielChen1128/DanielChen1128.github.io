@@ -22,10 +22,11 @@ assets/         Static assets (icons, media)
 ## Features
 
 - Mandalorian & Grogu-inspired styling using the owner's local theme palette and pixel art, with a dark default and a light/dark toggle.
-- Visual selected-work portfolio: original project overview images and clearly labeled concept schematics.
+- Conference travel map with eight owner-confirmed destinations.
 - Official organization marks for affiliations and experience, plus academic peer-review service.
 - Responsive navigation with a mobile menu.
-- Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by four topics aligned with the research cards (Speech & Audio, Security & Watermarking, Fairness in Speech AI, Multimodal & Agents), plus a downloadable academic CV. Citation counts are intentionally omitted since a static page cannot keep them current.
+- Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by four topics aligned with the research cards (Speech & Audio, Security & Watermarking, Fairness in Speech AI, Multimodal & Agents), plus a downloadable academic CV.
+- Overall Google Scholar metrics (total citations, h-index, i10-index), with a last-updated date. The owner's GPU Hub weekly job refreshes the marked HTML block when Scholar is accessible; blocked or invalid responses preserve the last known values.
 - Inline SVG icons on every link (GitHub, Scholar, LinkedIn, Email, arXiv, Code).
 - Reduced-motion friendly and keyboard accessible.
 - SEO metadata, Open Graph tags, and `Person` structured data.
