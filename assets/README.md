@@ -9,7 +9,7 @@
 
 Used only to identify the owner's education and experience; no endorsement is implied. Original colors are retained on white tiles.
 
-- `logos/ntu.png`: National Taiwan University emblem from the [official NTU emblem page](https://ntuweb.cloud.ntu.edu.tw/oldenglish/about/docs/mark1997.jpg). Also used for DISP Lab, whose independent logo was not located.
+- `logos/ntu.png`: National Taiwan University emblem from the [official NTU emblem page](https://www.ntu.edu.tw/about/emblem.html) (`/images/about/emblem_1.png`). Also used for DISP Lab, whose independent logo was not located.
 - `logos/bioasp.jpg`: [Bio-ASP Lab official logo](https://bio-asplab.citi.sinica.edu.tw/assets/img/logo.jpg).
 - `logos/inventec.svg`: [Inventec AI Center official logo](https://ai.inventec.com/wp-content/uploads/2022/07/LOGO-TCV3.svg).
 - `logos/leaderg.svg`: [LEADERG official logo](https://www.leaderg.com/tw/image/navbar/logo.svg).
@@ -26,4 +26,4 @@ All images are served locally; the site does not depend on external logo or imag
 
 ## Conference map
 
-- `conferences/world.svg`: equirectangular world outline generated from [world.geo.json](https://github.com/johan/world.geo.json) country polygons (Natural Earth-derived data). Locations and attendance were explicitly confirmed by the owner; they are not inferred from publication venues. Numbered callouts are offset from close-together cities and connected to their coordinates.
+- `conferences/world.svg`: equirectangular map (longitude -25° to 180°, latitude 72° to -48°) generated from [world.geo.json](https://github.com/johan/world.geo.json) country polygons (Natural Earth-derived data). Pins are HTML buttons positioned by percentage over it; hover, keyboard focus or a tap reveals the place, conference and year. Shanghai/Suzhou and Tokyo/Osaka are too close to separate at this scale, so each pair shares one pin that lists both. Locations and attendance were explicitly confirmed by the owner; they are not inferred from publication venues.

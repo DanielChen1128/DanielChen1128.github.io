@@ -144,6 +144,31 @@
     });
   });
 
+  /* ---- Conference map pins: hover/focus on desktop, tap to toggle on touch ---- */
+  var mapPins = Array.prototype.slice.call(doc.querySelectorAll(".map-pin"));
+  function closePins(except) {
+    mapPins.forEach(function (pin) {
+      if (pin !== except) pin.classList.remove("is-open");
+    });
+  }
+  mapPins.forEach(function (pin) {
+    var button = pin.querySelector(".map-pin__button");
+    if (!button) return;
+    button.addEventListener("click", function (e) {
+      e.stopPropagation();
+      closePins(pin);
+      pin.classList.toggle("is-open");
+    });
+  });
+  if (mapPins.length) {
+    doc.addEventListener("click", function (e) {
+      if (!e.target.closest(".map-pin")) closePins();
+    });
+    doc.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closePins();
+    });
+  }
+
   /* ---- Active section highlight ---- */
   var navLinks = Array.prototype.slice.call(doc.querySelectorAll('.nav__menu a[href^="#"]'));
   var sections = navLinks

@@ -325,20 +325,64 @@
         <span class="section__index">04</span>
         <h2 class="section__title">Conferences Around the World</h2>
       </div>
-      <p class="conference__intro">Places I have visited through research and conferences.</p>
-      <figure class="conference-map">
-        <img src="assets/conferences/world.svg" width="1080" height="540" alt="World map with eight conference stops: Tokyo, Osaka, Singapore, Suzhou, Barcelona, Shanghai, Sydney, and Bruges. Numbered locations are listed below." loading="lazy" />
-      </figure>
-      <ol class="conference-list">
-        <li><span class="conference-list__number">1</span><div><h3>Tokyo, Japan</h3><p>ICGSP 2024</p></div></li>
-        <li><span class="conference-list__number">2</span><div><h3>Osaka, Japan</h3><p>ICEIC 2025</p></div></li>
-        <li><span class="conference-list__number">3</span><div><h3>Singapore</h3><p>APSIPA ASC 2025</p></div></li>
-        <li><span class="conference-list__number">4</span><div><h3>Suzhou, China</h3><p>EMNLP 2025</p></div></li>
-        <li><span class="conference-list__number">5</span><div><h3>Barcelona, Spain</h3><p>ICASSP 2026</p></div></li>
-        <li><span class="conference-list__number">6</span><div><h3>Shanghai, China</h3><p>ISCAS 2026</p></div></li>
-        <li><span class="conference-list__number">7</span><div><h3>Sydney, Australia</h3><p>Interspeech 2026</p></div></li>
-        <li><span class="conference-list__number">8</span><div><h3>Bruges, Belgium</h3><p>EUSIPCO 2026</p></div></li>
-      </ol>
+      <div class="conference__meta">
+        <p><strong>8</strong> conferences <span aria-hidden="true">·</span> <strong>6</strong> countries <span aria-hidden="true">·</span> 2024&ndash;2026</p>
+        <p class="conference__hint">Hover or tap a pin</p>
+      </div>
+      <div class="conference-map">
+        <div class="conference-map__canvas">
+          <img src="assets/conferences/world.svg" width="1025" height="600" alt="" loading="lazy" />
+          <ul class="map-pins" aria-label="Conference locations">
+            <li class="map-pin" style="--x:13.77%; --y:17.33%" data-align="start" data-side="below">
+              <button class="map-pin__button" type="button" aria-label="Bruges, Belgium" aria-describedby="pin-bruges"></button>
+              <div class="map-pin__card" id="pin-bruges" role="tooltip">
+                <p class="map-pin__place">Bruges, Belgium</p>
+                <p class="map-pin__event"><span>EUSIPCO</span><time datetime="2026">2026</time></p>
+              </div>
+            </li>
+            <li class="map-pin" style="--x:13.26%; --y:25.51%" data-align="start" data-side="below">
+              <button class="map-pin__button" type="button" aria-label="Barcelona, Spain" aria-describedby="pin-barcelona"></button>
+              <div class="map-pin__card" id="pin-barcelona" role="tooltip">
+                <p class="map-pin__place">Barcelona, Spain</p>
+                <p class="map-pin__event"><span>ICASSP</span><time datetime="2026">2026</time></p>
+              </div>
+            </li>
+            <li class="map-pin" style="--x:62.84%; --y:58.87%">
+              <button class="map-pin__button" type="button" aria-label="Singapore" aria-describedby="pin-singapore"></button>
+              <div class="map-pin__card" id="pin-singapore" role="tooltip">
+                <p class="map-pin__place">Singapore</p>
+                <p class="map-pin__event"><span>APSIPA ASC</span><time datetime="2025">2025</time></p>
+              </div>
+            </li>
+            <li class="map-pin map-pin--cluster" style="--x:71.23%; --y:33.95%" data-side="below">
+              <button class="map-pin__button" type="button" aria-label="Shanghai and Suzhou, China" aria-describedby="pin-china"><span aria-hidden="true">2</span></button>
+              <div class="map-pin__card" id="pin-china" role="tooltip">
+                <p class="map-pin__place">Shanghai, China</p>
+                <p class="map-pin__event"><span>ISCAS</span><time datetime="2026">2026</time></p>
+                <p class="map-pin__place">Suzhou, China</p>
+                <p class="map-pin__event"><span>EMNLP</span><time datetime="2025">2025</time></p>
+              </div>
+            </li>
+            <li class="map-pin map-pin--cluster" style="--x:79.32%; --y:30.67%" data-align="end" data-side="below">
+              <button class="map-pin__button" type="button" aria-label="Tokyo and Osaka, Japan" aria-describedby="pin-japan"><span aria-hidden="true">2</span></button>
+              <div class="map-pin__card" id="pin-japan" role="tooltip">
+                <p class="map-pin__place">Tokyo, Japan</p>
+                <p class="map-pin__event"><span>ICGSP</span><time datetime="2024">2024</time></p>
+                <p class="map-pin__place">Osaka, Japan</p>
+                <p class="map-pin__event"><span>ICEIC</span><time datetime="2025">2025</time></p>
+              </div>
+            </li>
+            <li class="map-pin" style="--x:85.96%; --y:88.22%" data-align="end">
+              <button class="map-pin__button" type="button" aria-label="Sydney, Australia" aria-describedby="pin-sydney"></button>
+              <div class="map-pin__card" id="pin-sydney" role="tooltip">
+                <p class="map-pin__place">Sydney, Australia</p>
+                <p class="map-pin__event"><span>Interspeech</span><time datetime="2026">2026</time></p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <p class="conference-map__placeholder" aria-hidden="true">Tap a pin to see the conference</p>
+      </div>
     </section>
 
     <!-- PUBLICATIONS -->
@@ -348,18 +392,25 @@
         <h2 class="section__title">Publications</h2>
       </div>
 
-      <!-- scholar-metrics:start -->
-      <div class="scholar-metrics" aria-label="Google Scholar overall citation metrics">
-        <dl class="scholar-metrics__values">
-          <div><dt>Total citations</dt><dd>85</dd></div>
-          <div><dt>h-index</dt><dd>4</dd></div>
-          <div><dt>i10-index</dt><dd>1</dd></div>
-        </dl>
-        <p>Google Scholar · All time · Last updated <time datetime="2026-12-03">2026-12-03</time></p>
-      </div>
-      <!-- scholar-metrics:end -->
-
       <div class="pubs__bar">
+        <div class="pubs__summary">
+          <!-- scholar-metrics:start -->
+          <div class="scholar-metrics" aria-label="Google Scholar overall citation metrics">
+            <dl class="scholar-metrics__values">
+              <div><dt>Citations</dt><dd>85</dd></div>
+              <div><dt>h-index</dt><dd>4</dd></div>
+              <div><dt>i10-index</dt><dd>1</dd></div>
+            </dl>
+            <p class="scholar-metrics__note">All time · updated <time datetime="2026-12-03">2026-12-03</time></p>
+          </div>
+          <!-- scholar-metrics:end -->
+          <a class="scholar-link" href="https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&amp;hl=en"
+            target="_blank" rel="noopener">
+            <svg class="ic">
+              <use href="#i-scholar" />
+            </svg> Full list on Google Scholar
+          </a>
+        </div>
         <div class="filters" role="group" aria-label="Filter publications by topic">
           <button class="filter is-active" data-filter="all" type="button" aria-pressed="true">All</button>
           <button class="filter" data-filter="speech" type="button" aria-pressed="false">Speech &amp; Audio</button>
@@ -367,12 +418,6 @@
           <button class="filter" data-filter="fairness" type="button" aria-pressed="false">Fairness in Speech AI</button>
           <button class="filter" data-filter="multimodal" type="button" aria-pressed="false">Multimodal &amp; Agents</button>
         </div>
-        <a class="scholar-link" href="https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&amp;hl=en"
-          target="_blank" rel="noopener">
-          <svg class="ic">
-            <use href="#i-scholar" />
-          </svg> Full list on Google Scholar
-        </a>
       </div>
 
       <ol class="pubs">
