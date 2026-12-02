@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title desc">
+  <title id="title">ECGGuard concept overview</title>
+  <desc id="desc">Patient metadata is protected by error-correcting codes and embedded into an ECG signal, then decoded after signal disturbances. Diagnostic consistency is evaluated separately.</desc>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="none" stroke="#8fb4cf"/></marker></defs>
+  <rect width="800" height="440" fill="#1a1e24"/>
+  <g font-family="Arial,sans-serif"><text x="36" y="45" fill="#7cb56b" font-size="14" letter-spacing="3">ECGGUARD / CONCEPT OVERVIEW</text>
+  <g fill="#20252d" stroke="#383e47" stroke-width="2"><rect x="36" y="78" width="190" height="80" rx="12"/><rect x="300" y="78" width="200" height="80" rx="12"/><rect x="574" y="78" width="190" height="80" rx="12"/><rect x="36" y="224" width="190" height="90" rx="12"/><rect x="300" y="224" width="200" height="90" rx="12"/><rect x="574" y="224" width="190" height="90" rx="12"/></g>
+  <g fill="#dce2e8" font-size="19" text-anchor="middle"><text x="131" y="112">Patient metadata</text><text x="400" y="112">ECC protection</text><text x="669" y="112">Deep embedding</text><text x="131" y="260">Signal disturbances</text><text x="400" y="260">Watermark decoder</text><text x="669" y="260">Message recovery</text></g>
+  <g fill="#9aa3ae" font-size="14" text-anchor="middle"><text x="131" y="139">Payload bits</text><text x="400" y="139">Error-correcting codes</text><text x="669" y="139">Single-lead ECG</text><text x="131" y="289">Time shifts / missing samples</text><text x="400" y="289">Soft-decision decoding</text><text x="669" y="289">Whole-message verification</text></g>
+  <g stroke="#8fb4cf" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M230 118H286"/><path d="M504 118H560"/><path d="M669 166V190H131V212"/><path d="M230 270H286"/><path d="M504 270H560"/></g>
+  <path d="M40 365H115L124 354 136 374 150 333 162 392 176 357 188 365H305" fill="none" stroke="#7cb56b" stroke-width="3"/>
+  <text x="337" y="369" fill="#e09f3e" font-size="17">Also evaluate diagnostic consistency</text><text x="36" y="418" fill="#9aa3ae" font-size="12">Website schematic · not an experimental result or the paper's original figure</text></g>
+</svg>

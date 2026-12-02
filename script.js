@@ -28,7 +28,7 @@
   /* ---- Mobile nav ---- */
   var navToggle = doc.getElementById("navToggle");
   var navMenu = doc.getElementById("navMenu");
-  var mobileMQ = window.matchMedia("(max-width: 720px)");
+  var mobileMQ = window.matchMedia("(max-width: 980px)");
 
   function isOpen() {
     return navMenu && navMenu.classList.contains("is-open");
@@ -108,7 +108,8 @@
   Array.prototype.slice.call(doc.querySelectorAll('a[href="#top"]')).forEach(function (link) {
     link.addEventListener("click", function (e) {
       e.preventDefault();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
       if (window.history && window.history.replaceState) {
         window.history.replaceState(null, "", window.location.pathname + window.location.search);
       }

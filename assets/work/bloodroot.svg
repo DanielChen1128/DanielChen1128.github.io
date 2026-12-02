@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title desc">
+  <title id="title">Bloodroot research concept overview</title><desc id="desc">A conceptual comparison of ordinary audio model behavior and a watermark-triggered backdoor. This illustration does not provide implementation instructions or performance claims.</desc>
+  <rect width="800" height="440" fill="#1a1e24"/>
+  <g font-family="Arial,sans-serif"><text x="36" y="45" fill="#e07a4a" font-size="14" letter-spacing="3">BLOODROOT / WHEN WATERMARKING TURNS POISONOUS</text>
+  <g fill="#20252d" stroke="#383e47" stroke-width="2"><rect x="36" y="90" width="220" height="100" rx="12"/><rect x="36" y="250" width="220" height="100" rx="12"/><rect x="324" y="156" width="180" height="130" rx="12"/><rect x="574" y="90" width="190" height="100" rx="12"/><rect x="574" y="250" width="190" height="100" rx="12"/></g>
+  <g fill="#dce2e8" font-size="21" text-anchor="middle"><text x="146" y="151">Ordinary audio</text><text x="146" y="293">Watermarked audio</text><text x="414" y="215">Audio model</text><text x="669" y="136">Normal behavior</text><text x="669" y="294">Target behavior</text></g>
+  <g fill="#9aa3ae" font-size="14" text-anchor="middle"><text x="146" y="320">Watermark acts as trigger</text><text x="414" y="245">Backdoor vulnerability</text><text x="669" y="161">Without trigger</text><text x="669" y="321">With trigger</text></g>
+  <g fill="none" stroke-width="2"><path d="M264 140H294V198H312M512 198H543V140H563" stroke="#8fb4cf"/><path d="M264 300H294V249H312M512 249H543V300H563" stroke="#e07a4a"/></g>
+  <text x="36" y="391" fill="#e09f3e" font-size="17">Studying the security boundary between watermarking and model behavior</text><text x="36" y="421" fill="#9aa3ae" font-size="12">Website schematic · conceptual comparison, not an experimental results figure</text></g>
+</svg>

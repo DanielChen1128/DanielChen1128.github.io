@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title desc">
+  <title id="title">Model-adaptive steering concept overview</title><desc id="desc">Counterfactual anchors define a model-specific steering direction. Gender-unspecified prompts receive calibrated conditioning, while explicitly gendered prompts bypass intervention. Generator parameters remain frozen.</desc>
+  <rect width="800" height="440" fill="#1a1e24"/>
+  <g font-family="Arial,sans-serif"><text x="36" y="45" fill="#7cb56b" font-size="14" letter-spacing="3">INSTRUCTION TTS / TRAINING-FREE CALIBRATION</text>
+  <g fill="#20252d" stroke="#383e47" stroke-width="2"><rect x="36" y="85" width="310" height="85" rx="12"/><rect x="430" y="85" width="334" height="85" rx="12"/><rect x="36" y="244" width="190" height="90" rx="12"/><rect x="300" y="244" width="220" height="90" rx="12"/><rect x="594" y="244" width="170" height="90" rx="12"/></g>
+  <g fill="#dce2e8" font-size="20" text-anchor="middle"><text x="191" y="121">Counterfactual anchors</text><text x="597" y="121">Model-adaptive steering</text><text x="131" y="281">Style prompt</text><text x="410" y="281">Conditioning + shift</text><text x="679" y="281">Frozen TTS</text></g>
+  <g fill="#9aa3ae" font-size="14" text-anchor="middle"><text x="191" y="148">Estimate a deviation direction</text><text x="597" y="148">Select strength on development data</text><text x="131" y="309">No gender specified</text><text x="410" y="309">Model-specific interface</text><text x="679" y="309">Generate speech</text></g>
+  <g fill="none" stroke="#8fb4cf" stroke-width="2"><path d="M354 128H418m-9-5 9 5-9 5M234 289H288m-9-5 9 5-9 5M528 289H582m-9-5 9 5-9 5M597 178V204H410V232m-5-9 5 9 5-9"/></g>
+  <path d="M132 340V372H680V340" fill="none" stroke="#e09f3e" stroke-width="2" stroke-dasharray="5 5"/><rect x="228" y="357" width="350" height="30" rx="8" fill="#1a1e24"/><text x="403" y="377" text-anchor="middle" fill="#e09f3e" font-size="15">Explicit gender keywords → bypass steering</text>
+  <text x="36" y="418" fill="#9aa3ae" font-size="12">Website schematic · no model retraining · not a quantitative results chart</text></g>
+</svg>

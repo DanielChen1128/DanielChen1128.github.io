@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title desc">
+  <title id="title">TSMD concept overview</title><desc id="desc">Visual, audio and text streams are trained with temporal or whole-stream missingness to predict video highlight salience. The plotted curve is illustrative, not measured data.</desc>
+  <rect width="800" height="440" fill="#1a1e24"/>
+  <g font-family="Arial,sans-serif"><text x="36" y="45" fill="#7cb56b" font-size="14" letter-spacing="3">TSMD / ROBUST MULTIMODAL HIGHLIGHTS</text>
+  <g font-size="17" fill="#dce2e8"><text x="36" y="117">Visual</text><text x="36" y="187">Audio</text><text x="36" y="257">Text</text></g>
+  <g fill="#8fb4cf"><rect x="112" y="85" width="50" height="45" rx="5"/><rect x="172" y="85" width="50" height="45" rx="5"/><rect x="292" y="85" width="50" height="45" rx="5"/></g>
+  <g fill="#7cb56b"><rect x="112" y="155" width="50" height="45" rx="5"/><rect x="232" y="155" width="50" height="45" rx="5"/><rect x="292" y="155" width="50" height="45" rx="5"/></g>
+  <g fill="none" stroke="#6e5233" stroke-width="2" stroke-dasharray="5 4"><rect x="232" y="85" width="50" height="45" rx="5"/><rect x="172" y="155" width="50" height="45" rx="5"/><rect x="112" y="225" width="230" height="45" rx="5"/></g>
+  <g stroke="#8fb4cf" stroke-width="2" fill="none"><path d="M354 108H398V180H444m-9-5 9 5-9 5M354 178H444M354 248H398V180M638 180H725V284m-5-9 5 9 5-9"/></g>
+  <rect x="452" y="119" width="190" height="120" rx="12" fill="#20252d" stroke="#383e47" stroke-width="2"/><text x="547" y="164" text-anchor="middle" fill="#dce2e8" font-size="21">Highlight model</text><text x="547" y="192" text-anchor="middle" fill="#9aa3ae" font-size="14">Temporal / stream / mixed</text><text x="547" y="215" text-anchor="middle" fill="#9aa3ae" font-size="14">modality dropout</text>
+  <path d="M36 365H764" stroke="#383e47"/><path d="M40 351Q140 342 200 346T310 317T385 350T480 299T570 345T650 288T755 347" fill="none" stroke="#e09f3e" stroke-width="3"/>
+  <text x="36" y="301" fill="#9aa3ae" font-size="13">Dashed blocks: simulated missing inputs</text><text x="36" y="393" fill="#dce2e8" font-size="14">Video timeline → illustrative highlight salience</text><text x="36" y="422" fill="#9aa3ae" font-size="12">Website schematic · curve is illustrative, not measured results</text></g>
+</svg>

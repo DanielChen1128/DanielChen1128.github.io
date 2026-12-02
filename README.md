@@ -21,7 +21,9 @@ assets/         Static assets (icons, media)
 
 ## Features
 
-- Clean, restrained academic layout with light/dark theme toggle.
+- Mandalorian & Grogu-inspired styling using the owner's local theme palette and pixel art, with a dark default and a light/dark toggle.
+- Visual selected-work portfolio: original project overview images and clearly labeled concept schematics.
+- Official organization marks for affiliations and experience, plus academic peer-review service.
 - Responsive navigation with a mobile menu.
 - Publication list mirroring my [Google Scholar](https://scholar.google.com.tw/citations?user=jlBWeQEAAAAJ&hl=en) profile, filterable by four topics aligned with the research cards (Speech & Audio, Security & Watermarking, Fairness in Speech AI, Multimodal & Agents), plus a downloadable academic CV. Citation counts are intentionally omitted since a static page cannot keep them current.
 - Inline SVG icons on every link (GitHub, Scholar, LinkedIn, Email, arXiv, Code).
@@ -32,6 +34,8 @@ assets/         Static assets (icons, media)
 > Google Scholar, update the list in `index.html`.
 
 ## Local preview
+
+Visual asset sources and illustration notes: [`assets/README.md`](assets/README.md).
 
 Open `index.html` directly, or serve the folder:
 
